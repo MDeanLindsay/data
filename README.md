@@ -10,7 +10,6 @@ Everything is extracted and published automatically by a self-hosted [Dagster](h
 |---------|--------------|----------|
 | [**aviation-safety/**](aviation-safety/) | Worldwide aviation accidents & incidents from the Aviation Safety Network, one row per occurrence (aircraft, operator, casualties, location, phase of flight). | 2000-present |
 | [**film-deaths/**](film-deaths/) | On-screen film deaths from the Cinemorgue wiki, one row per death (actor, film, year, cause of death). | All years |
-| [**oregon-alcohol/**](oregon-alcohol/) | Monthly price list for every distilled spirit sold in Oregon's state liquor stores, one row per item per month (bottle, case, and per-ounce pricing). | 2020-present |
 | [**oregon-nonprofits/**](oregon-nonprofits/) | Nonprofit corporations registered with the Oregon Secretary of State, one row per organization (name, type, registry date, address). | 1850-present |
 | [**pdx-camps/**](pdx-camps/) | Portland campsite-ordinance enforcement, one flat row per neighborhood per month (cleanups, contacts, outcomes, warrants). | 2025-present |
 | [**pdx-crime/**](pdx-crime/) | Portland Police Bureau reported crime offenses, one row per incident-offense (location, category, offense type). | 2015-present |
